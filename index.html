@@ -473,6 +473,37 @@ flx:'Turn Sync off on the FLX4 for a week. Try it here opens the Beatmatch train
 setup:{'c3.cue':1,'c3.lo':-40,'B.spd':1.012},
 tracks:{'B.spd':[[0,1.012],[4,1.012],[4.02,1],[5,1],[5.02,.95],[5.96,.95],[5.98,1]],'c3.fader':[[8,0],[10,.8]],'c3.cue':[[0,1],[10,0]],'c2.lo':cut(12,0,-40),'c3.lo':cut(12,-40,0),'c2.fader':[[13,.8],[15,0]]},
 steps:[[0,'CDJ 3 runs in your headphones, a little fast: its kicks creep ahead of CDJ 2’s and start to flam. Without Pro DJ Link there is no BEAT SYNC, so fix it by ear.'],[2,'Listen for which kick comes first. CDJ 3 is ahead, so it is too fast.'],[4,'Pull the CDJ 3 tempo fader down a touch. The speeds now match, but it is still ahead.'],[5,'Nudge the jog ring backwards for a moment to pull it back into phase.'],[6,'Locked. The kicks land as one.'],[8,'Bring CH 3 up with LO killed, and keep listening: nudge again if it drifts.'],[10,'CUE off.'],[12,'Swap the lows.'],[13,'Fade CDJ 2 out.']]},
+{id:'r1',g:'R',n:1,title:'Train wreck',start:{A:32,B:0},bars:16,roles:{A:'mixOut',B:'mixIn'},tryAs:'beat',
+why:'Two kicks drifting apart (a flam, then a gallop) is the most common mistake. The fix has an order: get the drifting track out of the room first, fix it in your headphones, then bring it back. Fixing it live while the room listens makes the wreck longer.',
+gear:'CH 3 fader and CUE. CDJ 3 tempo fader and jog ring. CH 3 LO, CH 2 LO and fader.',
+flx:'With Sync on the FLX4 this never happens, so practice with Sync off. Try it here opens the Beatmatch trainer.',
+setup:{'c3.lo':-40,'B.spd':1.02},
+tracks:{'B.spd':[[0,1.02],[3,1.02],[3.02,1],[4,1],[4.02,.93],[4.98,.93],[5,1]],'c3.fader':[[0,.8],[2,.8],[2.25,0],[8,0],[10,.8]],'c3.cue':[[0,0],[2.25,1],[10,0]],'c2.lo':cut(12,0,-40),'c3.lo':cut(12,-40,0),'c2.fader':[[13,.8],[15,0]]},
+steps:[[0,'Mid-blend: CDJ 3 is up on CH 3 with LO killed, but it is running fast. Its kicks start to flam against CDJ 2’s.'],[2,'Get it out of the room: CH 3 fader down in one move, on a beat. The room hears CDJ 2 alone, which sounds intended.'],[2.25,'CUE on CH 3: now you fix it where only you can hear it.'],[3,'Tempo fader first: CDJ 3 was ahead, so pull it down a touch until the speeds match.'],[4,'Then the jog ring: nudge it back into phase.'],[6,'Locked. Listen for a full phrase before you trust it.'],[8,'Bring CH 3 back on the phrase, LO still killed.'],[10,'CUE off.'],[12,'Swap the lows.'],[13,'Fade CDJ 2 out. A two-bar absence is forgotten; a 16-bar wreck is not.']]},
+{id:'r2',g:'R',n:2,title:'Off the phrase',start:{A:32,B:0},bars:22,roles:{A:'mixOut',B:'mixIn'},bjump:4,
+why:'Starting the incoming track a few bars late keeps the beatmatch but puts its changes in the middle of the other track’s phrases. Beat jump by the difference fixes it without stopping anything.',
+gear:'CDJ 3 BEAT JUMP (size 16 beats on the touch screen), QUANTIZE on. CH 3 mids and LO, CH 2 LO and fader.',
+setup:{'B.play':0,'c3.lo':-40,'c3.hm':-27,'c3.lm':-27,'c3.fader':0},
+tracks:{'B.play':[[0,0],[4,1]],'c3.fader':[[4,0],[5,.8]],'B.bj':[[0,0],[10,1],[10.25,0]],'B.jmp':[[0,0],[10,4]],'B.jn':[[0,0],[10,1]],'c3.hm':[[11,-27],[14,0]],'c3.lm':[[11,-27],[14,-10],[16,-10],[17,0]],'c2.lo':cut(16,0,-40),'c3.lo':cut(16,-40,0),'c2.fader':[[18,.8],[21,0]]},
+steps:[[0,'CDJ 2 plays. CDJ 3 is cued on B, ready.'],[4,'The mistake: CDJ 3 is started on bar 5 of the phrase instead of the 1. It is beatmatched, so nothing sounds wrong yet. CH 3 comes up with LO killed.'],[8,'The tell: CDJ 3’s fills and new hat patterns land halfway through CDJ 2’s phrases, never on the 1.'],[10,'Set the beat-jump size to 16 beats (4 bars) and press BEAT JUMP ▶ once, on a beat. QUANTIZE keeps the beatmatch; the phrases now line up.'],[11,'Carry on with the blend: bring CH 3’s mids in.'],[16,'The bass swap now lands on both tracks’ phrase line.'],[18,'Fade CDJ 2 out. Late by 4 bars means jump forward 4; early by 4 means jump back.']]},
+{id:'r3',g:'R',n:3,title:'Key clash',start:{A:32,B:0},bars:12,roles:{A:'mixOut',B:'mixIn'},
+why:'Two melodies in keys that don’t agree sound sour within a bar. Don’t wait it out: scoop the mids so only drums overlap, then shorten the blend and finish on the next 4-bar line.',
+gear:'CH 3 HI MID and LO MID, CH 2 HI MID and LO MID, both LO knobs, CH 2 fader.',
+setup:{'c3.lo':-40},
+tracks:{'c3.hm':[[1,0],[1.5,-27],[4.5,-27],[6,0]],'c3.lm':[[1,0],[1.5,-27],[4.5,-27],[6,0]],'c2.hm':[[2,0],[3,-15]],'c2.lm':[[2,0],[3,-15]],'c2.lo':cut(4,0,-40),'c3.lo':cut(4,-40,0),'c2.fader':[[4.5,.8],[7,0]]},
+steps:[[0,'CDJ 3 is up with its mids in, and it clashes: the two melodies sound sour.'],[1,'Within a bar: scoop CH 3 HI MID and LO MID to −27. Now only its drums and hats overlap.'],[2,'Scoop CH 2’s mids partway too, so neither melody leads while both play.'],[4,'Don’t wait for the 16-bar phrase: swap the lows on the next 4-bar line.'],[4.5,'Bring CH 3’s mids back as CH 2 fades out over 2 bars. The clash lasted a bar; the change sounds quick, not wrong.']]},
+{id:'r4',g:'R',n:4,title:'Dead air',start:{A:32,B:0},bars:10,roles:{A:'mixOut',B:'mixIn'},
+why:'Silence happens: a track runs out, or PAUSE gets pressed on the wrong deck. Recover with energy, not apology: start the next track from a strong point, on the next 1, at full level.',
+gear:'CDJ 3 hot cue (a drop) and PLAY. CH 3 fader, CH 2 fader.',
+setup:{'B.play':0},
+tracks:{'A.play':[[0,1],[2,0]],'B.pad':[[0,0],[.5,4]],'B.jmp':[[0,0],[.5,64]],'B.play':[[0,0],[3,1]],'c3.fader':[[0,0],[3,0],[3.03,.8]],'c2.fader':[[0,.8],[2.25,0]]},
+steps:[[0,'CDJ 3 is loaded and parked on hot cue D, a drop. CH 3 is down.'],[2,'CDJ 2 stops: it ran out, or PAUSE got hit on the wrong deck. The room goes quiet. (In Try it, press PAUSE on CDJ 2 yourself to set this up.)'],[2.25,'If it was a wrong PAUSE, press PLAY again at once: a one-beat gap reads as a break. If the track is over, close CH 2 and count to the next 1.'],[3,'On the 1: PLAY on CDJ 3 and CH 3 straight up to full. A drop after a silence lands like a planned break.'],[5,'Breathe, then build the next transition normally. Most of the room will remember the drop, not the gap.']]},
+{id:'r5',g:'R',n:5,title:'Too hot: red meters',start:{A:32,B:0},bars:12,roles:{A:'mixOut',B:'mixIn'},
+why:'A louder master or a hot track pushes the meters into the red, and the sound system or limiter squashes it. Fix the channel, not the master: trim GAIN on the hot track so both channels sit at the same level.',
+gear:'CH 3 GAIN and meter, CH 3 fader, both LO knobs, CH 2 fader.',
+setup:{'c3.lo':-40,'c3.gain':6},
+tracks:{'c3.fader':[[0,0],[2,.8]],'c3.gain':[[3,6],[4,0]],'c2.lo':cut(8,0,-40),'c3.lo':cut(8,-40,0),'c2.fader':[[10,.8],[12,0]]},
+steps:[[0,'CDJ 3’s track is mastered louder than CDJ 2’s, and CH 3 GAIN was left high.'],[2,'As CH 3 comes up, its meter runs into the red and the mix gets louder and harsher.'],[3,'Trim CH 3 GAIN down over a bar until its meter matches CH 2’s. Leave the master alone: it is the venue’s headroom.'],[8,'Swap the lows. Both kicks now hit the same level.'],[10,'Fade CDJ 2 out. Next time, set GAIN with CUE before the fader comes up.']]},
 ];
 for(const T of TECH)T.bars=T.bars||16;
 let T=TECH[0],t=0,playing=true,repeat=true;
@@ -942,7 +973,7 @@ function nrm(k,v){if(k==='gain')return v>=0?.5+v/20:.5*(1-Math.min(40,-v)/40);if
 const hz=v=>{const f=20*Math.pow(1000,v);return f>=1000?(f/1000).toFixed(1)+' kHz':Math.round(f)+' Hz'};
 /* UI */
 const chips=$('chips');
-const GRP={T:'Transitions',L:'Low-end swaps',P:'Phrasing & performance',N:'Navigation & recovery',F:'Performance'};
+const GRP={T:'Transitions',L:'Low-end swaps',P:'Phrasing & performance',N:'Navigation & recovery',R:'When it goes wrong',F:'Performance'};
 const SET={name:'',rows:[],layers:{}};const PERF={plan:null,on:false};
 const sEsc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 let BEST={};try{BEST=JSON.parse(localStorage.getItem('xl_best')||'{}')}catch(e){}
@@ -2110,6 +2141,22 @@ const BOOTH=[
  <tr><td>Crossfader</td><td>Always active</td><td>X / Y / OFF per channel, curve switch. Most techno blends leave every channel on OFF. ${BE('c3.x')}</td></tr>
  <tr><td>Gain</td><td>rekordbox auto-gain, TRIM knob</td><td>Manual GAIN: match levels by the meters before you blend. ${BE('c3.gain')}</td></tr>
  <tr><td>Headphones</td><td>Cue + mix</td><td>CUE per channel, CUE·MST blend, SPLIT CUE (cue left, mix right). ${BE('split')}</td></tr></table>`]],
+['When it goes wrong',[
+ `<b>Order of recovery</b>: get the problem out of the room first (fader down, mids scooped, a loop), fix it in your headphones, then bring it back on a phrase. A short absence is forgotten; a long visible fix is not.`,
+ `<b>Kicks drifting apart (train wreck)</b>: CH fader down on a beat, CUE on, tempo fader for speed, jog for phase, back in on the next phrase. ${BP('r1','R1')}`,
+ `<b>Started on the wrong bar</b>: its changes land mid-phrase. BEAT JUMP by the difference (16 beats for 4 bars) and the phrases line up. ${BP('r2','R2')}`,
+ `<b>Keys clash</b>: scoop both mids within a bar so only drums overlap, then finish on the next 4-bar line. ${BP('r3','R3')}`,
+ `<b>Silence (a track ran out, or PAUSE on the wrong deck)</b>: wrong PAUSE, press PLAY at once. Track over, start the next one from a drop on the next 1, at full level. ${BP('r4','R4')}`,
+ `<b>Meters in the red, or a channel's PK! LED lit</b>: trim GAIN on the hot channel, leave the master alone. ${BP('r5','R5')}`,
+ `<b>Next track not ready, or the playing one is about to end</b>: loop 4 or 8 bars of its groove and take your time. ${BP('n3','N3')}`,
+ `<b>The room isn't with it</b>: change direction on the free deck, never the playing one. ${BP('n4','N4')}`,
+ `<b>A cued track blasts into the room</b> (wrong fader up): if it isn't beatmatched, pull it straight down. If it is, kill its LO and treat it as the start of a blend.`,
+ `<b>USB not read or pulled out</b>: on firmware 1.08 or later a CDJ-3000 caches the whole loaded track once the thin buffer line under the small waveform reaches the end; after that, pulling the USB doesn't stop it. An SD card is different: opening its cover stops the track. Loop what's playing if you need time, then load from your backup USB on a free deck.`,
+ `<b>A player freezes</b>: leave its fader down and play from the other decks. Restart it out of the mix; it takes a while to boot, so loop something if needed.`,
+ `<b>Headphones fail</b>: use short, phrase-aligned changes (hot cue on a drop, started on the 1) and EQ swaps rather than long blends, and match tempo by the BPM on the screens.`,
+ `<b>A channel is silent</b>: check its input select is on LINE (not USB 1, PHONO or USB 2), the fader and CUE work, and GAIN is up. If it's truly dead, the CDJ is cabled to that channel, so play from the other decks and ask the venue tech to repatch it to a spare channel.`,
+ `<b>The monitor is loud or late</b>: mix to your headphones, not the room's echo, and ask for the monitor lower.`,
+ `<b>Sound or power cuts out</b>: nothing to fix mid-mix. When it's back, restart with a strong track from a drop, as after any silence.`]],
 ['Habits that change',[
  `<b>No mouse</b>: browse on the deck itself, one deck at a time, with the rotary selector and the touch screen. ${BE('B.selector')}`,
  `<b>No pad FX</b>: movement comes from EQ, the filters, CRUNCH and loops.`,
